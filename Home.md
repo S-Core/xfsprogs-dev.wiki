@@ -12,3 +12,5 @@ as the amount used in fs.
 $ xfs_copy -f regular_file /dev/sdd1 <br> 
 copy xfs filesystem to /dev/sdd1 from regular file
 which was copied using "xfs_copy -s"
+
+![](https://repository-images.githubusercontent.com/206241956/371a8c00-cff3-11e9-81f1-66098c314584)
