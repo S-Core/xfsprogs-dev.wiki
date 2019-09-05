@@ -1,5 +1,3 @@
-Welcome to the xfsprogs-dev wiki!
-
 ## xfs_copy: copy/restore xfs filesystem to/from regular file
     
 When copying to regular file, the length of the resulting file is equal to the size of the source filesystem. <br>
